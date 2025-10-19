@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenden</title>
+    <!-- Tailwind css cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Responsive Navbar -->
+    <nav
+      class="bg-green-100 p-3 flex justify-between items-center shadow-xl sticky top-0 z-10"
+    >
+      <h1 class="text-2xl font-semibold">Greenden</h1>
+      <!-- <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="h-6 w-6 md:hidden"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+        />
+      </svg> -->
+
+      <button
+        class="md:hidden p-2 rounded-md text-gray-600 hover:bg-green-200 focus:outline-none focus:ring-2 focus:ring-green-300"
+        aria-label="Open menu"
+      >
+        <!-- Use Tailwind height/width classes to size the SVG -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="h-6 w-6"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+          />
+        </svg>
+      </button>
+
+      <!-- Desktop links -->
+      <ul class="hidden md:flex gap-5 text-gray-600">
+        <li>
+          <a class="hover:underline hover:text-black" href="./index.html">Home</a>
+        </li>
+        <li>
+          <a class="hover:underline hover:text-black" href="./product.html">Product</a>
+        </li>
+        <li>
+          <a class="hover:underline hover:text-black" href="./contact.html">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Product Section -->
+<section id="products" class="py-12 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Bestsellers</h2>
+
+    <!-- Product Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Product 1 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+        <img src="./images/bestseller_1.png" alt="Plant Pot" class="w-full h-56 object-cover rounded-t-2xl" />
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold mb-2">Aloe Vera</h3>
+          <p class="text-gray-500 mb-3">Fresh indoor plant</p>
+          <span class="block text-xl font-bold mb-3">₹499</span>
+          <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+        <img src="./images/bestseller_1.png" alt="Flower Pot" class="w-full h-56 object-cover rounded-t-2xl" />
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold mb-2">Peace Lily</h3>
+          <p class="text-gray-500 mb-3">Elegant white bloom</p>
+          <span class="block text-xl font-bold mb-3">₹699</span>
+          <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+        <img src="./images/bestseller_1.png" alt="Cactus" class="w-full h-56 object-cover rounded-t-2xl" />
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold mb-2">Mini Cactus</h3>
+          <p class="text-gray-500 mb-3">Low maintenance plant</p>
+          <span class="block text-xl font-bold mb-3">₹299</span>
+          <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+        <img src="./images/bestseller_1.png" alt="Indoor Plant" class="w-full h-56 object-cover rounded-t-2xl" />
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold mb-2">Snake Plant</h3>
+          <p class="text-gray-500 mb-3">Perfect air purifier</p>
+          <span class="block text-xl font-bold mb-3">₹599</span>
+          <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Footer -->
+
+    <section>
+      <footer class="bg-green-100 text-center p-3 mt-5">
+        <p>&copy; 2025 Greenden. All rights reserved.</p>
+      </footer>
+    </section>
+  </body>
+</html>
